@@ -1,0 +1,7 @@
+def jaccard_similarity(str1, str2):
+    a, b = set(str1.split()), set(str2.split())
+    return len(a & b) / len(a | b)
+
+texto1 = "A gestão de projetos exige planejamento eficiente"
+texto2 = "Projetos de gestão requerem planejamento eficiente"
+print("Similaridade Jaccard:", jaccard_similarity(texto1, texto2))
